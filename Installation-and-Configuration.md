@@ -61,7 +61,7 @@ You must fill in the following fields inside `config.json`:
   * `bridge_channel_id`: The "bridge" channel for the server. Meant for usage with the chat bridge plugin.
 
 ### Configuring Settings
-You can read about configuring the various settings for the bot [here]()
+You can read about configuring the various settings for the bot [here](https://github.com/iDarkLightning/LiteBot/wiki/Configuring-Plugins)
 
 ## Updating
 Updating the bot is extremely simple. Simply run:
