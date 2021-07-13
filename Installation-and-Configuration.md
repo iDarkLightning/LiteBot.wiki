@@ -36,7 +36,7 @@ You can shut down the bot by running:
 docker-compose down
 ```
 
-## Configuring the Bot
+## Configuring
 After the first run, a config file should be generated at `config/config.json`.
 
 Within the server `server.properties` of your server(s) configure these properties:
