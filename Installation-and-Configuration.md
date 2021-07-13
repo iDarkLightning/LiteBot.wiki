@@ -14,15 +14,30 @@ After you have created a discord application, you can clone this repository like
 git clone https://github.com/iDarkLightning/LiteBot.git
 ```
 
-After cloning the repo, navigate to the cloned directory and run:
+### Environment Variables
+
+After cloning the repo, rename the `.env.template` file to `.env` and fill out your environment variables.
+* `SERVER_PORT`: The port that the LiteBot server should run on
+* `SERVER_DOMAIN`: The domain for the LiteBot server, should be set to `http://<ip>:<port>` if no domain is configured
+* `USING_LTA`: Whether or not the servers are running [litebot-mod](https://github.com/iDarkLightning/litebot-mod)
+* `MONGO_EXPRESS_PORT`: The port that the [mongo-express](https://github.com/mongo-express/mongo-express) server should run on
+* `DB_USERNAME`: The username to log in to the database
+* `DB_PASSWORD`: The password to log in to the database
+
+## Running
+You can run the bot by running the following command inside the bot's directory:
 
 ```bash
-docker-compose up --build
+docker-compose up # you can add -d if you would like the bot to run in the background
 ```
 
-On the first run, the config file will be generated at `config/config.json`
+You can shut down the bot by running:
+```bash
+docker-compose down
+```
 
 ## Configuring the Bot
+After the first run, a config file should be generated at `config/config.json`.
 
 Within the server `server.properties` of your server(s) configure these properties:
 * `broadcast-rcon-to-ops` should be set to `false` in order to ensure that the chat is not spammed for OP players from bot usage
@@ -47,18 +62,6 @@ You must fill in the following fields inside `config.json`:
 
 ### Configuring Settings
 You can read about configuring the various settings for the bot [here]()
-
-## Running
-You can run the bot by running the following command inside the bot's directory:
-
-```bash
-docker-compose up # you can add -d if you would like the bot to run in the background
-```
-
-You can shut down the bot by running:
-```bash
-docker-compose down
-```
 
 ## Updating
 Updating the bot is extremely simple. Simply run:
